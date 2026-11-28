@@ -92,6 +92,7 @@ A web-based academic management system designed to organize academic teams, mana
 • **Database Management:** Using MySQL to structure and manage academic teams, project data, and role-specific information.
 • **Real-Time Infrastructure:** Configured Laravel Reverb to support real-time event broadcasting.
 •**This project is in progress**
+
 **Tech:** `PHP` `Laravel` `React` `Tailwind CSS` `Inertia.js` `MySQL` `Laravel Reverb` `Git` `GitHub`
 
 

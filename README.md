@@ -84,15 +84,15 @@ A full-stack Learning Management System in development, built with Laravel, Vue.
 
 **Tech:** `Laravel` `PHP` `Vue.js` `Inertia.js` `MySQL` `Tailwind CSS`
 
-### 2. Hospital & Clinics Management System
+### 2.ATPMS – Academic Teams & Projects Management System
 
-A university team project focused on managing the operations of a hospital and its clinics. My contribution is focused on the **Admin Control** module.
+A web-based academic management system designed to organize academic teams, manage projects, coordinate responsibilities, and provide dedicated workspaces for **different academic roles.**
 
-- Managing doctor, patient, clinic, and user-account records.
-- Developing administrative workflows and role-based account management.
-- Working on notifications and administrative activity logs.
-
-**Tech:** `Java` `JavaFX` `Database Management`
+• **Backend-Frontend Integration:** Integrated Laravel backend functionality with React interfaces through Inertia.js.
+• **Database Management:** Using MySQL to structure and manage academic teams, project data, and role-specific information.
+• **Real-Time Infrastructure:** Configured Laravel Reverb to support real-time event broadcasting.
+•**This project is in progress**
+**Tech:** `PHP` `Laravel` `React` `Tailwind CSS` `Inertia.js` `MySQL` `Laravel Reverb` `Git` `GitHub`
 
 
 ## 🤝 Let's Connect

@@ -89,8 +89,11 @@ A full-stack Learning Management System in development, built with Laravel, Vue.
 A web-based academic management system designed to organize academic teams, manage projects, coordinate responsibilities, and provide dedicated workspaces for **different academic roles.**
 
 • **Backend-Frontend Integration:** Integrated Laravel backend functionality with React interfaces through Inertia.js.
+
 • **Database Management:** Using MySQL to structure and manage academic teams, project data, and role-specific information.
+
 • **Real-Time Infrastructure:** Configured Laravel Reverb to support real-time event broadcasting.
+
 •**This project is in progress**
 
 **Tech:** `PHP` `Laravel` `React` `Tailwind CSS` `Inertia.js` `MySQL` `Laravel Reverb` `Git` `GitHub`
